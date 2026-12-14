@@ -1,0 +1,7 @@
+chromadb==1.5.9
+groq==1.7.0
+pandas==3.1.2
+python-dotenv==1.2.4
+semantic-router==0.0.20
+SQLAlchemy==2.1.10
+streamlit==1.68.0
